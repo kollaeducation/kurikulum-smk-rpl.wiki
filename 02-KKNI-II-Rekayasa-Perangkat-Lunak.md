@@ -415,7 +415,7 @@
 		<tr>
 			<td>13</td>
 			<td>J.620100.046.01</td>
-			<td>Melakukan Logging Aplikasi/td>
+			<td>Melakukan Logging Aplikasi</td>
 		</tr>
 	</tbody>
 </table>
