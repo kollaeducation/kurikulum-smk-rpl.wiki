@@ -5,17 +5,17 @@
 	<tbody>
 		<tr>
 			<td>1</td>
-			<th>Nama Skema</th>
+			<td><strong>Nama Skema</strong></td>
 			<td>KKNI Level II pada Kompetensi Keahlian Rekayasa Perangkat Lunak</td>
 		</tr>
 		<tr>
 			<td>2</td>
-			<th>Tanggal disahkan</th>
+			<td><strong>Tanggal disahkan</strong></td>
 			<td>6 November 2017</td>
 		</tr>
 		<tr>
 			<td>3</td>
-			<th>Tujuan Sertifikasi</th>
+			<td><strong>Tujuan Sertifikasi</strong></td>
 			<td>
 			<ol>
 				<li>Memastikan kompetensi kerja KKNI Level II Rekayasa Perangkat Lunak.</li>
@@ -25,7 +25,7 @@
 		</tr>
 		<tr>
 			<td>4</td>
-			<th>Kompetensi yang harus dicapai</th>
+			<td><strong>Kompetensi yang harus dicapai</strong></td>
 			<td>
 				<ol>
 					<li> 6 (enam) Unit Kompetensi Inti</li>
