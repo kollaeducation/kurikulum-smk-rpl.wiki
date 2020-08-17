@@ -1,4 +1,4 @@
-<h1>KKNI Level II pada Kompetensi Keahlian Rekayasa Perangkat Lunak</h1>
+<h1>KKNI II Rekayasa Perangkat Lunak</h1>
 
 <h2>1. Ikhtisar</h2>
 <table>
