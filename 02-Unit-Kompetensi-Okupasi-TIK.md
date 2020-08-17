@@ -1,6 +1,6 @@
 <h1>Unit Kompetensi Okupasi TIK</h1>
 
-[Unit Kompetensi Okupasi TIK](../../blob/master/pdf/2018_Unit_Kompetensi_Okupasi_TIK.pdf)
+[Unit Kompetensi Okupasi TIK](../blob/master/pdf/2018_Unit_Kompetensi_Okupasi_TIK.pdf)
 
 <h2>Referensi</h2>
 
