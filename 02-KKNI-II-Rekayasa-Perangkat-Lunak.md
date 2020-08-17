@@ -4,14 +4,17 @@
 <table>
 	<tbody>
 		<tr>
+			<td>1</td>
 			<th>Nama Skema</th>
 			<td>KKNI Level II pada Kompetensi Keahlian Rekayasa Perangkat Lunak</td>
 		</tr>
 		<tr>
-		<th>Tanggal disahkan</th>
-		<td>6 November 2017</td>
+			<td>2</td>
+			<th>Tanggal disahkan</th>
+			<td>6 November 2017</td>
 		</tr>
 		<tr>
+			<td>3</td>
 			<th>Tujuan Sertifikasi</th>
 			<td>
 			<ol>
@@ -21,6 +24,7 @@
 			</td>
 		</tr>
 		<tr>
+			<td>4</td>
 			<th>Kompetensi yang harus dicapai</th>
 			<td>
 				<ol>
@@ -43,8 +47,9 @@
 	</thead>
 	<tbody>
 		<tr>
-			<th></th>
-			<th colspan="2">Kompetensi Umum dan Inti</th>
+			<td></td>
+			<td></td>
+			<th>Kompetensi Umum dan Inti</th>
 		</tr>
 		<tr>
 			<td>1</th>
@@ -77,8 +82,9 @@
 			<td>Mengidentifikasi aspek kode etik dan HAKI di bidang TIK</td>
 		</tr>
 		<tr>
-			<th></th>
-			<th colspan="2">Kompetensi Pilihan / Fungsional</th>
+			<td></td>
+			<td></td>
+			<th>Kompetensi Pilihan / Fungsional</th>
 		</tr>
 		<tr>
 			<td>7</th>
@@ -182,8 +188,9 @@
 	</thead>
 	<tbody>
 		<tr>
-			<th></th>
-			<th colspan="2">Kompetensi Umum dan Inti</th>
+			<td></td>
+			<td></td>
+			<th>Kompetensi Umum dan Inti</th>
 		</tr>
 		<tr>
 			<td>1</th>
@@ -201,8 +208,9 @@
 			<td>Mengidentifikasi aspek kode etik dan HAKI di bidang TIK</td>
 		</tr>
 		<tr>
-			<th></th>
-			<th colspan="2">Kompetensi Pilihan / Fungsional</th>
+			<td></td>
+			<td></td>
+			<th>Kompetensi Pilihan / Fungsional</th>
 		</tr>
 		<tr>
 			<td>4</td>
@@ -253,8 +261,9 @@
 	</thead>
 	<tbody>
 		<tr>
-			<th></th>
-			<th colspan="2">Kompetensi Umum dan Inti</th>
+			<td></td>
+			<td></td>
+			<th>Kompetensi Umum dan Inti</th>
 		</tr>
 		<tr>
 			<td>1</th>
@@ -282,8 +291,9 @@
 			<td>Mengidentifikasi aspek kode etik dan HAKI di bidang TIK</td>
 		</tr>
 		<tr>
-			<th></th>
-			<th colspan="2">Kompetensi Pilihan / Fungsional</th>
+			<td></td>
+			<td></td>
+			<th>Kompetensi Pilihan / Fungsional</th>
 		</tr>
 		<tr>
 			<td>6</td>
@@ -334,8 +344,9 @@
 	</thead>
 	<tbody>
 		<tr>
-			<th></th>
-			<th colspan="2">Kompetensi Umum dan Inti</th>
+			<td></td>
+			<td></td>
+			<th>Kompetensi Umum dan Inti</th>
 		</tr>
 		<tr>
 			<td>1</th>
@@ -408,6 +419,3 @@
 		</tr>
 	</tbody>
 </table>
-
-<h2>Referensi</h2>
-https://psmk.kemdikbud.go.id/konten/2927/skema-sertifikasi-kkni-level-ii
