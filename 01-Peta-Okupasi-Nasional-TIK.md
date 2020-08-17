@@ -1,4 +1,4 @@
-<h1>Peta Okupasi Nasional dalam KKNI Pada Area Fungsi TIK</h1>
+<h1>Peta Okupasi Nasional TIK</h1>
 
 [Peta Okupasi Nasional TIK](../../blob/master/pdf/Peta_Okupasi_Nasional_TIK.pdf)
 
