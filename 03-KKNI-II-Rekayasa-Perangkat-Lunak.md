@@ -423,7 +423,7 @@
 <h2>Referensi</h2>
 <ol>
 	<li>
-		<a href="https://psmk.kemdikbud.go.id/konten/2927/skema-sertifikasi-kkni-level-ii" title="Skema-sertifikasi-kkni-level-ii">Skema-sertifikasi-kkni-level-ii</a>
+		<a href="https://psmk.kemdikbud.go.id/konten/2927/skema-sertifikasi-kkni-level-ii" title="Skema Sertifikasi KKNI Level II" target="_blank">Skema Sertifikasi KKNI Level II</a>
 	</li>
 </ol>
 
