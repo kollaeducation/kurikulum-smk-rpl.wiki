@@ -307,7 +307,7 @@
 		</tr>
 		<tr>
 			<td>8</td>
-			<td>J.620100.0007.01</td>
+			<td>J.620100.007.01</td>
 			<td>Mengimplementasikan Rancangan Entitas dan Keterkaitan Antar Entitas</td>
 		</tr>
 		<tr>
