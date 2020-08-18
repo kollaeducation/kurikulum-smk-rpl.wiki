@@ -4,7 +4,7 @@
 <ol>
   <li>Ikhtisar</li>
   <li>RPL C1
-    <ol style="list-style-type: lower-alpha;">
+    <ol style="color: red;">
       <li>Simulasi dan Komunikasi Digital</li>
       <li>Fisika</li>
       <li>Kimia</li>
