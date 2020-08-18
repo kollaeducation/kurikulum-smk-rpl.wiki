@@ -1,4 +1,4 @@
-<h1>KKNI II Rekayasa Perangkat Lunak</h1>
+<h1>KKNI Level II Rekayasa Perangkat Lunak</h1>
 
 <h2>Daftar Isi</h2>
 <ol>
