@@ -14,12 +14,12 @@
 			<td>6 November 2017</td>
 		</tr>
                 <tr>
-			<td>2</td>
-			<td><strong>Link dokumen</strong></td>
+			<td>3</td>
+			<td><strong>Alamat dokumen resmi</strong></td>
 			<td><a href="https://psmk.kemdikbud.go.id/konten/2927/skema-sertifikasi-kkni-level-ii" title="Skema Sertifikasi KKNI Level II" target="_blank">Skema Sertifikasi KKNI Level II</a></td>
 		</tr>
 		<tr>
-			<td>3</td>
+			<td>4</td>
 			<td><strong>Tujuan Sertifikasi</strong></td>
 			<td>
 			<ol>
@@ -29,7 +29,7 @@
 			</td>
 		</tr>
 		<tr>
-			<td>4</td>
+			<td>5</td>
 			<td><strong>Kompetensi yang harus dicapai</strong></td>
 			<td>
 				<ol>
