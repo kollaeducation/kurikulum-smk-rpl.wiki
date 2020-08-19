@@ -1,6 +1,6 @@
 <h1>Peta Okupasi Nasional TIK</h1>
 
-[Peta Okupasi Nasional TIK](../../blob/master/pdf/Peta_Okupasi_Nasional_TIK.pdf)
+[Peta Okupasi Nasional TIK](../blob/master/pdf/Peta_Okupasi_Nasional_TIK.pdf)
 
 <h2>Referensi</h2>
 
