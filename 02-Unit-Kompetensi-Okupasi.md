@@ -1,4 +1,4 @@
-<h1>Unit Kompetensi Okupasi TIK</h1>
+<h1>Unit Kompetensi Okupasi KKNI TIK</h1>
 
 <h2>Pemrogram Junior (Junior Coder)</h2>
 <table>
