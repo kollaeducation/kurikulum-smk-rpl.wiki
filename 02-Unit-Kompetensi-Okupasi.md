@@ -3,7 +3,6 @@
 <h2 id="daftar-isi">Daftar Isi</h2>
 <ol>
   <li><a href="#020204" title="020204 - Junior Coder">020204 - Junior Coder</li>
-  <li><a href="#020403" title="020403 - Junior Web Developer">020403 - Junior Web Developer</li>
   <li><a href="#020404" title="020404 - Junior Mobile Programmer">020404 - Junior Mobile Programmer</li>
   <li><a href="#020505" title="020505 - Junior Web Programmer">020505 - Junior Web Programmer</li>
   <li><a href="#referensi" title="Referensi">Referensi</li>
