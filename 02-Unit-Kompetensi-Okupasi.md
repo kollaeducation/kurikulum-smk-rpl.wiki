@@ -2,7 +2,7 @@
 
 <h2 id="daftar-isi">Daftar Isi</h2>
 <ol>
-  <li><a href="#020204" title="020204 - Junior Coder">020204 - Junior Coder</li>
+  <li><a href="#020204" title="020204 - Junior Coder">020204 - Junior Coderd</li>
   <li><a href="#020401" title="020401 - Junior Object Programmer">020401 - Junior Object Programmer</li>
   <li><a href="#020403" title="020403 - Junior Web Developer">020403 - Junior Web Developer</li>
   <li><a href="#020404" title="020404 - Junior Mobile Programmer">020404 - Junior Mobile Programmer</li>
@@ -12,7 +12,7 @@
 
 <hr>
 
-<h2 id="020204">020204 - Junior Coder</h2>
+<h2 id="020204">020204 - Junior Coderd</h2>
 
 <table>
     <thead>
@@ -65,6 +65,7 @@
             <td>Melaksanakan pengujian unit program</td>
         </tr>
     </tbody>
+</table>
 
 <a href="#daftar-isi" title="^ top">^ top</a>
 
