@@ -14,6 +14,58 @@
 
 <h2 id="020204">020204 - Junior Coder</h2>
 
+<table>
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Kode</th>
+            <th>Unit Kompetensi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>J.620100.004.02</td>
+            <td>Menggunakan struktur data</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>J.620100.009.01</td>
+            <td>Menggunakan spesifikasi program</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>J.620100.010.01</td>
+            <td>Menerapkan perintah eksekusi bahasa pemrograman berbasis teks,
+                grafik, dan multimedia</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>J.620100.016.01</td>
+            <td>Menulis kode dengan prinsip sesuai guidelines dan best practices</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>J.620100.017.02</td>
+            <td>Mengimplementasikan pemrograman terstruktur</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>J.620100.023.02</td>
+            <td>Membuat dokumen kode program</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>J.620100.025.02</td>
+            <td>Melakukan debugging</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>J.620100.033.02 </td>
+            <td>Melaksanakan pengujian unit program</td>
+        </tr>
+    </tbody>
+
 <a href="#daftar-isi" title="^ top">^ top</a>
 
 <hr>
