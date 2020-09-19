@@ -16,8 +16,8 @@
     <th>Paid</th>
   </tr>
   <tr>
-    <td rowspan="6">1</td>
-    <td rowspan="6">Okupasi Nasional</td>
+    <td>1</td>
+    <td>Okupasi Nasional</td>
     <td>SoloLearn</td>
     <td>SoloLearn</td>
     <td><a href="https://www.sololearn.com/Course/JavaScript/" title="JavaScript Fundamentals">JavaScript Fundamentals</a></td>
