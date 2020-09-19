@@ -1,6 +1,5 @@
 <table>
   <tr>
-    <tr>
     <th rowspan="2">No</th>
     <th rowspan="2">Skema</th>
     <th rowspan="2">Platform</th>
