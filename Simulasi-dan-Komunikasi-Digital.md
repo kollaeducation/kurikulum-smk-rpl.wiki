@@ -11,7 +11,7 @@
 
 <hr>
 
-<h2>Ikhtisar</h2>
+<h2 id="ikhtisar">Ikhtisar</h2>
 
 <table>
   <tbody>
@@ -54,7 +54,7 @@
 
 <hr>
 
-<h2>Kompetensi Pemerintah</h2>
+<h2 id="kompetensi">Kompetensi Pemerintah</h2>
 
 <table>
   <thead>
