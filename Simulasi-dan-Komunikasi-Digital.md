@@ -7,6 +7,7 @@
   <li><a href="#kompetensi" title="Kompetensi">Kompetensi</li>
   <li><a href="#silabus" title="Silabus">Silabus</li>
   <li><a href="#referensi" title="Referensi">Referensi</li>
+  <li><a href="#sertifikasi" title="">Sertifikasi</li>
 </ol>
 
 <hr>
@@ -143,6 +144,11 @@ kolaboratif daring</td>
       <td>Membuat laporan hasil pasca-produksi</td>
     </tr>
   </tbody>
+  <tfoot>
+    <tr>
+      <th colspan="4">Referensi: <a href="https://psmk.kemdikbud.go.id/konten/2505/kompetensi-inti-dan-kompetensi-dasar-ki-kd-smkmak" title="Kompetensi Inti dan Kompetensi Dasar (KI & KD) SMK/MAK">Kompetensi Inti dan Kompetensi Dasar (KI & KD) SMK/MAK</a></th>
+    </tr>
+  </tfoot>
 </table>
 
 <a href="#daftar-isi" title="^ top">^ top</a>
