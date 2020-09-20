@@ -4,15 +4,54 @@
 
 <ol>
   <li><a href="#ikhtisar" title="Ikhtisar">Ikhtisar</li>
+  <li><a href="#kompetensi" title="Kompetensi">Kompetensi</li>
   <li><a href="#silabus" title="Silabus">Silabus</li>
-  <li><a href="#materi" title="Materi">Materi</li>
   <li><a href="#referensi" title="Referensi">Referensi</li>
   <li><a href="#sertifikasi" title="">Sertifikasi</li>
 </ol>
 
 <hr>
 
-<h2>Silabus</h2>
+<h2>Ikhtisar</h2>
+
+<table>
+  <tbody>
+    <tr>
+      <td><strong>Nama Program</strong></td>
+      <td>Simulasi dan Komunikasi Digital</td>
+    </tr>
+    <tr>
+      <td><strong>Kode Program</strong></td>
+      <td><strong>ke.js.01.000.00.1</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Perkiraan Waktu Pelatihan</th>
+      <td>108 JP (@ 45 Menit)</td>
+    </tr>
+    <tr>
+      <td><strong>Persyaratan Umum Peserta Pelatihan</strong></td>
+      <td>
+        <ol>
+          <li>Murid SMK</li>
+        </ol>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Persyaratan Umum Tenaga Pengajar</strong></td>
+      <td>
+        <ol>
+          <li>Guru SMK</li>
+        </ol>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<a href="#daftar-isi" title="^ top">^ top</a>
+
+<hr>
+
+<h2>Kompetensi</h2>
 
 <table>
   <thead>
