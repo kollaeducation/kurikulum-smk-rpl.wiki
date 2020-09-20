@@ -2,7 +2,7 @@
 
 <h2>Daftar Isi</h2>
 
-<ol>a
+<ol>
   <li><a href="#ikhtisar" title="Ikhtisar">Ikhtisar</li>
   <li><a href="#kompetensi" title="Kompetensi">Kompetensi</li>
   <li><a href="#silabus" title="Silabus">Silabus</li>
