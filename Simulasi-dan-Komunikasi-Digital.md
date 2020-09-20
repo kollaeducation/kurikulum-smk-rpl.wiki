@@ -17,18 +17,18 @@
   <tbody>
     <tr>
       <td><strong>Nama Program</strong></td>
-      <td>Simulasi dan Komunikasi Digital</td>
+      <td><strong>Simulasi dan Komunikasi Digital</strong></td>
     </tr>
     <tr>
       <td><strong>Kode Program</strong></td>
       <td><strong>ke.skd.01.000.00.1</strong></td>
     </tr>
     <tr>
-      <td><strong>Kompetensi Acuan</strong></td>
+      <td><strong>Kompetensi Pemerintah</strong></td>
       <td><a href="https://psmk.kemdikbud.go.id/konten/2505/kompetensi-inti-dan-kompetensi-dasar-ki-kd-smkmak" title="Kompetensi Inti dan Kompetensi Dasar (KI & KD) SMK/MAK" target="_blank">Kompetensi Inti dan Kompetensi Dasar (KI & KD) SMK/MAK</a></td>
     </tr>
     <tr>
-      <td><strong>Pemetaan Silabus</th>
+      <td><strong>Pemetaan Kompetensi</th>
       <td>Kolla Education</td>
     </tr>
     <tr>
@@ -54,7 +54,7 @@
 
 <hr>
 
-<h2>Kompetensi</h2>
+<h2>Kompetensi Pemerintah</h2>
 
 <table>
   <thead>
