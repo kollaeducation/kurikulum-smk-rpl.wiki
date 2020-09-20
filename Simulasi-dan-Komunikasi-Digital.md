@@ -7,7 +7,6 @@
   <li><a href="#kompetensi" title="Kompetensi">Kompetensi</li>
   <li><a href="#silabus" title="Silabus">Silabus</li>
   <li><a href="#referensi" title="Referensi">Referensi</li>
-  <li><a href="#sertifikasi" title="">Sertifikasi</li>
 </ol>
 
 <hr>
@@ -22,7 +21,7 @@
     </tr>
     <tr>
       <td><strong>Kode Program</strong></td>
-      <td><strong>ke.js.01.000.00.1</strong></td>
+      <td><strong>ke.skd.01.000.00.1</strong></td>
     </tr>
     <tr>
       <td><strong>Perkiraan Waktu Pelatihan</th>
@@ -31,17 +30,13 @@
     <tr>
       <td><strong>Persyaratan Umum Peserta Pelatihan</strong></td>
       <td>
-        <ol>
-          <li>Murid SMK</li>
-        </ol>
+        Murid SMK
       </td>
     </tr>
     <tr>
       <td><strong>Persyaratan Umum Tenaga Pengajar</strong></td>
       <td>
-        <ol>
-          <li>Guru SMK</li>
-        </ol>
+        Guru SMK
       </td>
     </tr>
   </tbody>
