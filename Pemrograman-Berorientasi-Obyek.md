@@ -19,7 +19,7 @@
     </tr>
     <tr>
       <td><strong>Kode Program</strong></td>
-      <td><strong>ke.bd.01.000.00.1</strong></td>
+      <td><strong>ke.pbo.01.000.00.1</strong></td>
     </tr>
     <tr>
       <td><strong>Kompetensi Pemerintah</strong></td>
