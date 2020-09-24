@@ -1,6 +1,5 @@
-<h1>Unit Kompetensi Okupasi KKNI TIK</h1>
-
 <h2 id="daftar-isi">Daftar Isi</h2>
+
 <ol>
   <li><a href="#020204" title="020204 - Junior Coder">020204 - Junior Coder</li>
   <li><a href="#020404" title="020404 - Junior Mobile Programmer">020404 - Junior Mobile Programmer</li>
