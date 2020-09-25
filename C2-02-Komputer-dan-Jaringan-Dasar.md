@@ -1,5 +1,3 @@
-<h1>Komputer dan Jaringan Dasar</h1>
-
 <h2>Daftar Isi</h2>
 
 <ol>
