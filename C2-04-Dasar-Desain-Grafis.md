@@ -1,5 +1,3 @@
-<h1>Dasar Desain Grafis</h1>
-
 <h2>Daftar Isi</h2>
 
 <ol>
