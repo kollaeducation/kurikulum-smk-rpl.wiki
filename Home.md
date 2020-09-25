@@ -1,7 +1,7 @@
 <ol>
   <li><a href="./" title="Home">Home</li>
   <li><a href="https://github.com/kollaeducation/kurikulum-smk-rpl/wiki/01-Profil-Lulusan" title="Profil Lulusan">Profil Lulusan</li>
-  <li><a href="./wiki/02-KKNI" title="KKNI">KKNI</li>
+  <li><a href="wiki/02-KKNI" title="KKNI">KKNI</li>
   <li><a href="https://github.com/kollaeducation/kurikulum-smk-rpl/wiki/03-Kurikulum" title="Kurikulum">Kurikulum</li>
   <li><a href="https://github.com/kollaeducation/kurikulum-smk-rpl/wiki/C1.1-Simulasi-dan-Komunikasi-Digital" title="C1.1 Simulasi dan Komunikasi Digital">C1.1 Simulasi dan Komunikasi Digital</li>
   <li><a href="https://github.com/kollaeducation/kurikulum-smk-rpl/wiki/C2.1-Sistem-Komputer" title="C1.1 Sistem Komputer">C1.1 Sistem Komputer</li>
