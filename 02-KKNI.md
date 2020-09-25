@@ -10,10 +10,14 @@
       <li>Pemrograman Berorientasi Obyek</li>
     </ol>
   </li>
-  <li>Referensi</li>
 </ol>
+<ol>
+  <li><a href="#ikhtisar" title="Ikhtisar">Ikhtisar</li>
+  <li><a href="#kompetensi" title="Unit Kompetensi">Unit Kompetensi</li>
+  <li><a href="#klaster" title="Klaster Kompetensi">Klaster Kompetensi</li></ol>
 
-<h2>1. Ikhtisar</h2>
+<h2 id="ikhtisar">Ikhtisar</h2>
+
 <table>
 	<tbody>
 		<tr>
@@ -54,7 +58,7 @@
 	</tbody>
 </table>
 
-<h2>2. Unit Kompetensi</h2>
+<h2 id="kompetensi">Unit Kompetensi</h2>
 <table>
 	<thead>
 		<tr>
@@ -192,10 +196,11 @@
 	</tbody>
 </table>
 
-<h2>3. Pencapaian Kompetensi</h2>
+<h2 id="klaster">Klaster Kompetensi</h2>
+
 <p>Skema KKNI Level II pada kompetensi keahlian Rekayasa Perangkat Lunak dapat dicapai melalui pendekatan klaster dan harus dicapai dalam 3 (dua) tahun. Klaster yang digunakan adalah sebagai berikut:</p>
 
-<h3>3.1. Pemrograman Dasar</h3>
+<h3>1. Pemrograman Dasar</h3>
 <table>
 	<thead>
 		<tr>
@@ -268,7 +273,7 @@
 	</tbody>
 </table>
 
-<h3>3.2. Pemrograman Web</h3>
+<h3>2. Pemrograman Web</h3>
 <table>
 	<thead>
 		<tr>
@@ -351,7 +356,7 @@
 	</tbody>
 </table>
 
-<h3>3.3. Pemrograman Berorientasi Obyek</h3>
+<h3>3. Pemrograman Berorientasi Obyek</h3>
 <table>
 	<thead>
 		<tr>
