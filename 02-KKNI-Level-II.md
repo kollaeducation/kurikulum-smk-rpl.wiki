@@ -1,6 +1,5 @@
-<h1>KKNI Level II Rekayasa Perangkat Lunak</h1>
-
 <h2>Daftar Isi</h2>
+
 <ol>
   <li>Ikhtisar</li>
   <li>Unit Kompetensi</li>
