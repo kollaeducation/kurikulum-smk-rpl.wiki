@@ -3,7 +3,10 @@
 <ol>
   <li><a href="#ikhtisar" title="Ikhtisar">Ikhtisar</li>
   <li><a href="#kompetensi" title="Unit Kompetensi">Unit Kompetensi</li>
-  <li><a href="#klaster" title="Klaster Kompetensi">Klaster Kompetensi</li></ol>
+  <li><a href="#klaster" title="Klaster Kompetensi">Klaster Kompetensi</li>
+</ol>
+
+<hr>
 
 <h2 id="ikhtisar">Ikhtisar</h2>
 
