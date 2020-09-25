@@ -107,7 +107,8 @@
           <td>4</td>
       </tr>
       <tr>
-          <th colspan="3">Jumlah A</th>
+          <th colspan="2">Jumlah A</th>
+          <td>1.734</td>
           <td>19</td>
           <td>19</td>
           <td>15</td>
@@ -119,7 +120,8 @@
           <td colspan="9"><strong>B. Muatan Kewilayahan</strong></td>
       </tr>
       <tr>
-          <th colspan="3">Jumlah B</th>
+          <th colspan="2">Jumlah B</th>
+          <td>252</td>
           <td>5</td>
           <td>5</td>
           <td>2</td>
@@ -167,7 +169,7 @@
           <td>-</td>
       </tr>
       <tr>
-          <th colspan="9"><strong>C2. Dasar Program Keahlian</strong></th>
+          <td colspan="9"><strong>C2. Dasar Program Keahlian</strong></td>
       </tr>
       <tr>
           <td>1</td>
@@ -214,7 +216,7 @@
           <td>-</td>
       </tr>
       <tr>
-          <th colspan="9"><strong>C3. Kompetensi Keahlian</strong></th>
+          <td colspan="9"><strong>C3. Kompetensi Keahlian</strong></td>
       </tr>
       <tr>
           <td>1</td>
