@@ -38,7 +38,7 @@
   </thead>
   <tbody>
       <tr>
-          <td colspan="8">A. Muatan Nasional</td>
+          <td colspan="9">A. Muatan Nasional</td>
       </tr>
       <tr>
           <td>1</td>
@@ -50,6 +50,61 @@
           <td>3</td>
           <td>3</td>
           <td>3</td>
+      </tr>
+      <tr>
+          <td>2</td>
+          <td>Pendidikan Pancasila dan Kewarganegaraan</td>
+          <td>212</td>
+          <td>2</td>
+          <td>2</td>
+          <td>2</td>
+          <td>2</td>
+          <td>2</td>
+          <td>2</td>
+      </tr>
+      <tr>
+          <td>3</td>
+          <td>Bahasa Indonesia</td>
+          <td>320</td>
+          <td>4</td>
+          <td>4</td>
+          <td>3</td>
+          <td>3</td>
+          <td>2</td>
+          <td>2</td>
+      </tr>
+      <tr>
+          <td>4</td>
+          <td>Matematika</td>
+          <td>424</td>
+          <td>4</td>
+          <td>4</td>
+          <td>4</td>
+          <td>4</td>
+          <td>4</td>
+          <td>4</td>
+      </tr>
+      <tr>
+          <td>5</td>
+          <td>Sejarah Indonesia</td>
+          <td>108</td>
+          <td>3</td>
+          <td>3</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td>6</td>
+          <td>Bahasa Inggris</td>
+          <td>352</td>
+          <td>3</td>
+          <td>3</td>
+          <td>3</td>
+          <td>3</td>
+          <td>4</td>
+          <td>4</td>
       </tr>
   </tbody>
 </table>
