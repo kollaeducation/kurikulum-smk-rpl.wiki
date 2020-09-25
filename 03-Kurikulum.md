@@ -38,7 +38,7 @@
   </thead>
   <tbody>
       <tr>
-          <td colspan="9">A. Muatan Nasional</td>
+          <td colspan="9"><strong>A. Muatan Nasional</strong></td>
       </tr>
       <tr>
           <td>1</td>
@@ -107,7 +107,7 @@
           <td>4</td>
       </tr>
       <tr>
-          <td colspan="3">Jumlah A</td>
+          <th colspan="3">Jumlah A</th>
           <td>19</td>
           <td>19</td>
           <td>15</td>
@@ -116,10 +116,10 @@
           <td>15</td>
       </tr>
       <tr>
-          <td colspan="9">B. Muatan Kewilayahan</td>
+          <td colspan="9"><strong>B. Muatan Kewilayahan</strong></td>
       </tr>
       <tr>
-          <td colspan="3">Jumlah B</td>
+          <th colspan="3">Jumlah B</th>
           <td>5</td>
           <td>5</td>
           <td>2</td>
@@ -128,10 +128,10 @@
           <td>-</td>
       </tr>
       <tr>
-          <td colspan="9">C. Muatan Peminatan Kejuruan</td>
+          <td colspan="9"><strong>C. Muatan Peminatan Kejuruan</strong></td>
       </tr>
       <tr>
-          <td colspan="9">C1. Dasar Bidang Keahlian</td>
+          <td colspan="9"><strong>C1. Dasar Bidang Keahlian</strong></td>
       </tr>
       <tr>
           <td>1</td>
@@ -167,7 +167,7 @@
           <td>-</td>
       </tr>
       <tr>
-          <td colspan="9">C2. Dasar Program Keahlian</td>
+          <th colspan="9"><strong>C2. Dasar Program Keahlian</strong></th>
       </tr>
       <tr>
           <td>1</td>
@@ -214,7 +214,7 @@
           <td>-</td>
       </tr>
       <tr>
-          <td colspan="9">C3. Kompetensi Keahlian</td>
+          <th colspan="9"><strong>C3. Kompetensi Keahlian</strong></th>
       </tr>
       <tr>
           <td>1</td>
@@ -272,7 +272,8 @@
           <td>8</td>
       </tr>
       <tr>
-          <td colspan="3">Jumlah C</td>
+          <th colspan="2">Jumlah C</th>
+          <td>3.030</td>
           <td>22</td>
           <td>22</td>
           <td>31</td>
@@ -281,7 +282,8 @@
           <td>33</td>
       </tr>
       <tr>
-          <td colspan="3">Total</td>
+          <th colspan="2">Total</th>
+          <td>5.016</td>
           <td>46</td>
           <td>46</td>
           <td>48</td>
