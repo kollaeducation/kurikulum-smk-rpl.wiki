@@ -42,7 +42,7 @@
       </tr>
       <tr>
           <td>1</td>
-          <td>Pendidikan Agama dan Budi Pekerti</td>
+          <td><strong>Pendidikan Agama dan Budi Pekerti</strong></td>
           <td>318</td>
           <td>3</td>
           <td>3</td>
@@ -53,7 +53,7 @@
       </tr>
       <tr>
           <td>2</td>
-          <td>Pendidikan Pancasila dan Kewarganegaraan</td>
+          <td><strong>Pendidikan Pancasila dan Kewarganegaraan</strong></td>
           <td>212</td>
           <td>2</td>
           <td>2</td>
@@ -64,7 +64,7 @@
       </tr>
       <tr>
           <td>3</td>
-          <td>Bahasa Indonesia</td>
+          <td><strong>Bahasa Indonesia</strong></td>
           <td>320</td>
           <td>4</td>
           <td>4</td>
@@ -75,7 +75,7 @@
       </tr>
       <tr>
           <td>4</td>
-          <td>Matematika</td>
+          <td><strong>Matematika</strong></td>
           <td>424</td>
           <td>4</td>
           <td>4</td>
@@ -86,7 +86,7 @@
       </tr>
       <tr>
           <td>5</td>
-          <td>Sejarah Indonesia</td>
+          <td><strong>Sejarah Indonesia</strong></td>
           <td>108</td>
           <td>3</td>
           <td>3</td>
@@ -97,7 +97,7 @@
       </tr>
       <tr>
           <td>6</td>
-          <td>Bahasa Inggris</td>
+          <td><strong>Bahasa Inggris</strong></td>
           <td>352</td>
           <td>3</td>
           <td>3</td>
@@ -105,6 +105,189 @@
           <td>3</td>
           <td>4</td>
           <td>4</td>
+      </tr>
+      <tr>
+          <td colspan="3">Jumlah A</td>
+          <td>19</td>
+          <td>19</td>
+          <td>15</td>
+          <td>15</td>
+          <td>15</td>
+          <td>15</td>
+      </tr>
+      <tr>
+          <td colspan="9">B. Muatan Kewilayahan</td>
+      </tr>
+      <tr>
+          <td colspan="3">Jumlah B</td>
+          <td>5</td>
+          <td>5</td>
+          <td>2</td>
+          <td>2</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td colspan="9">C. Muatan Peminatan Kejuruan</td>
+      </tr>
+      <tr>
+          <td colspan="9">C1. Dasar Bidang Keahlian</td>
+      </tr>
+      <tr>
+          <td>1</td>
+          <td><strong>Simulasi dan Komunikasi Digital</strong></td>
+          <td>108</td>
+          <td>3</td>
+          <td>3</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td>2</td>
+          <td><strong>Fisika</strong></td>
+          <td>108</td>
+          <td>3</td>
+          <td>3</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td>3</td>
+          <td><strong>Kimia</strong></td>
+          <td>108</td>
+          <td>3</td>
+          <td>3</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td colspan="9">C2. Dasar Program Keahlian</td>
+      </tr>
+      <tr>
+          <td>1</td>
+          <td><strong>Sistem Komputer</strong></td>
+          <td>72</td>
+          <td>2</td>
+          <td>2</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td>2</td>
+          <td><strong>Komputer dan Jaringan Dasar</strong></td>
+          <td>180</td>
+          <td>5</td>
+          <td>5</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td>3</td>
+          <td><strong>Pemrograman Dasar</strong></td>
+          <td>108</td>
+          <td>3</td>
+          <td>3</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td>4</td>
+          <td><strong>Dasar Desain Grafis</strong></td>
+          <td>108</td>
+          <td>3</td>
+          <td>3</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td colspan="9">C3. Kompetensi Keahlian</td>
+      </tr>
+      <tr>
+          <td>1</td>
+          <td><strong>Pemodelan Perangkat Lunak</strong></td>
+          <td>144</td>
+          <td>-</td>
+          <td>-</td>
+          <td>4</td>
+          <td>4</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td>2</td>
+          <td><strong>Basis Data</strong></td>
+          <td>280</td>
+          <td>-</td>
+          <td>-</td>
+          <td>4</td>
+          <td>4</td>
+          <td>4</td>
+          <td>4</td>
+      </tr>
+      <tr>
+          <td>3</td>
+          <td><strong>Pemrograman Berorientasi Obyek</strong></td>
+          <td>560</td>
+          <td>-</td>
+          <td>-</td>
+          <td>8</td>
+          <td>8</td>
+          <td>8</td>
+          <td>8</td>
+      </tr>
+      <tr>
+          <td>4</td>
+          <td><strong>Pemrograman Web dan Perangkat Bergerak</strong></td>
+          <td>730</td>
+          <td>-</td>
+          <td>-</td>
+          <td>8</td>
+          <td>8</td>
+          <td>13</td>
+          <td>13</td>
+      </tr>
+      <tr>
+          <td>5</td>
+          <td><strong>Produk Kreatif dan Kewirausahaan</strong></td>
+          <td>524</td>
+          <td>-</td>
+          <td>-</td>
+          <td>7</td>
+          <td>7</td>
+          <td>8</td>
+          <td>8</td>
+      </tr>
+      <tr>
+          <td colspan="3">Jumlah C</td>
+          <td>22</td>
+          <td>22</td>
+          <td>31</td>
+          <td>31</td>
+          <td>33</td>
+          <td>33</td>
+      </tr>
+      <tr>
+          <td colspan="3">Total</td>
+          <td>46</td>
+          <td>46</td>
+          <td>48</td>
+          <td>48</td>
+          <td>48</td>
+          <td>48</td>
       </tr>
   </tbody>
 </table>
