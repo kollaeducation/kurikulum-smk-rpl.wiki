@@ -1,17 +1,6 @@
 <h2>Daftar Isi</h2>
 
 <ol>
-  <li>Ikhtisar</li>
-  <li>Unit Kompetensi</li>
-  <li>Pencapaian Kompetensi
-     <ol>
-      <li>Pemrograman Dasar</li>
-      <li>Pemrograman Web</li>
-      <li>Pemrograman Berorientasi Obyek</li>
-    </ol>
-  </li>
-</ol>
-<ol>
   <li><a href="#ikhtisar" title="Ikhtisar">Ikhtisar</li>
   <li><a href="#kompetensi" title="Unit Kompetensi">Unit Kompetensi</li>
   <li><a href="#klaster" title="Klaster Kompetensi">Klaster Kompetensi</li></ol>
@@ -58,7 +47,12 @@
 	</tbody>
 </table>
 
+<a href="#daftar-isi" title="^ top">^ top</a>
+
+<hr>
+
 <h2 id="kompetensi">Unit Kompetensi</h2>
+
 <table>
 	<thead>
 		<tr>
@@ -195,6 +189,10 @@
 		</tr>
 	</tbody>
 </table>
+
+<a href="#daftar-isi" title="^ top">^ top</a>
+
+<hr>
 
 <h2 id="klaster">Klaster Kompetensi</h2>
 
@@ -443,10 +441,9 @@
 	</tbody>
 </table>
 
-<h2>Referensi</h2>
-<ol>
-	<li>
-		<a href="https://psmk.kemdikbud.go.id/konten/2927/skema-sertifikasi-kkni-level-ii" title="Skema Sertifikasi KKNI Level II" target="_blank">Skema Sertifikasi KKNI Level II</a>
+<a href="#daftar-isi" title="^ top">^ top</a>
+
+<hr>
 	</li>
 </ol>
 
