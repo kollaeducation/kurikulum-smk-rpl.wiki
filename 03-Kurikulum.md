@@ -38,7 +38,7 @@
   </thead>
   <tbody>
       <tr>
-          <td colspan="9"><strong>A. Muatan Nasional</strong></td>
+          <td colspan="9">A. Muatan Nasional</td>
       </tr>
       <tr>
           <td>1</td>
@@ -117,7 +117,7 @@
           <td>15</td>
       </tr>
       <tr>
-          <td colspan="9"><strong>B. Muatan Kewilayahan</strong></td>
+          <td colspan="9">B. Muatan Kewilayahan</td>
       </tr>
       <tr>
           <th colspan="2">Jumlah B</th>
@@ -130,10 +130,10 @@
           <td>-</td>
       </tr>
       <tr>
-          <td colspan="9"><strong>C. Muatan Peminatan Kejuruan</strong></td>
+          <td colspan="9">C. Muatan Peminatan Kejuruan</td>
       </tr>
       <tr>
-          <td colspan="9"><strong>C1. Dasar Bidang Keahlian</strong></td>
+          <td colspan="9">C1. Dasar Bidang Keahlian</td>
       </tr>
       <tr>
           <td>1</td>
@@ -169,7 +169,7 @@
           <td>-</td>
       </tr>
       <tr>
-          <td colspan="9"><strong>C2. Dasar Program Keahlian</strong></td>
+          <td colspan="9">C2. Dasar Program Keahlian</td>
       </tr>
       <tr>
           <td>1</td>
@@ -216,7 +216,7 @@
           <td>-</td>
       </tr>
       <tr>
-          <td colspan="9"><strong>C3. Kompetensi Keahlian</strong></td>
+          <td colspan="9">C3. Kompetensi Keahlian</td>
       </tr>
       <tr>
           <td>1</td>
