@@ -107,7 +107,7 @@
           <td>4</td>
       </tr>
       <tr>
-          <th colspan="2">Jumlah A</th>
+          <td colspan="2">Jumlah A</td>
           <td>1.734</td>
           <td>19</td>
           <td>19</td>
@@ -120,7 +120,29 @@
           <td colspan="9">B. Muatan Kewilayahan</td>
       </tr>
       <tr>
-          <th colspan="2">Jumlah B</th>
+          <td>1</td>
+          <td><strong>Seni Budaya</strong></td>
+          <td>108</td>
+          <td>3</td>
+          <td>3</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td>2</td>
+          <td><strong>Pendidikan Jasmani, Olahraga dan Kesehatan</strong></td>
+          <td>144</td>
+          <td>2</td>
+          <td>2</td>
+          <td>2</td>
+          <td>2</td>
+          <td>-</td>
+          <td>-</td>
+      </tr>
+      <tr>
+          <td colspan="2">Jumlah B</td>
           <td>252</td>
           <td>5</td>
           <td>5</td>
@@ -274,7 +296,7 @@
           <td>8</td>
       </tr>
       <tr>
-          <th colspan="2">Jumlah C</th>
+          <td colspan="2">Jumlah C</td>
           <td>3.030</td>
           <td>22</td>
           <td>22</td>
@@ -284,7 +306,7 @@
           <td>33</td>
       </tr>
       <tr>
-          <th colspan="2">Total</th>
+          <td colspan="2">Total</td>
           <td>5.016</td>
           <td>46</td>
           <td>46</td>
