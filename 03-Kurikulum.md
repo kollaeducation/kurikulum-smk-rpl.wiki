@@ -23,7 +23,9 @@
           <th colspan="6">Kelas</th>
       </tr>
       <tr>
-          <th colspan="6">Kelas</th>
+          <th colspan="2">X</th>
+          <th colspan="2">XI</th>
+          <th colspan="2">XII</th>
       </tr>
       <tr>
           <th>1</th>
