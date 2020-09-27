@@ -9,6 +9,46 @@
 
 <h2 id="ikhtisar">Ikhtisar</h2>
 
+<table>
+	<tbody>
+		<tr>
+			<td>1</td>
+			<td><strong>Nama Skema</strong></td>
+			<td>KKNI Level II pada Kompetensi Keahlian Rekayasa Perangkat Lunak</td>
+		</tr>
+		<tr>
+			<td>2</td>
+			<td><strong>Tanggal disahkan</strong></td>
+			<td>6 November 2017</td>
+		</tr>
+                <tr>
+			<td>3</td>
+			<td><strong>Alamat dokumen resmi</strong></td>
+			<td><a href="https://psmk.kemdikbud.go.id/konten/2927/skema-sertifikasi-kkni-level-ii" title="Skema Sertifikasi KKNI Level II" target="_blank">Skema Sertifikasi KKNI Level II</a></td>
+		</tr>
+		<tr>
+			<td>4</td>
+			<td><strong>Tujuan Sertifikasi</strong></td>
+			<td>
+			<ol>
+				<li>Memastikan kompetensi kerja KKNI Level II Rekayasa Perangkat Lunak.</li>
+				<li>Sebagai acuan dalam melaksanakan asesmen oleh LSP SMK dan asesor kompetensi.</li>
+				</ol>
+			</td>
+		</tr>
+		<tr>
+			<td>5</td>
+			<td><strong>Kompetensi yang harus dicapai</strong></td>
+			<td>
+				<ol>
+					<li> 6 (enam) Unit Kompetensi Inti</li>
+					<li>17 (tujuh belas) Unit Kompetensi Pilihan</li>
+				</ol>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
 <a href="#daftar-isi" title="^ top">^ top</a>
 
 <hr>
